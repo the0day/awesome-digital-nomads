@@ -124,6 +124,7 @@
 - [Monzo](https://monzo.com) - A UK bank with a smartphone app offering zero fees on international transactions.
 - [Multi-currency budgeting with Google Sheets](https://medium.com/@richdecibels/multi-currency-budgeting-for-digital-nomads-68da7687e3d1) - Utilize Google Sheets formulas to manage and track income and expenses in multiple currencies.
 - [Local Bitcoins](https://localbitcoins.com/) - Buy and sell Bitcoins locally or remotely.
+- [IMBA Wallet](https://imbawallet.com/) - Crypto-funded virtual Visa/Mastercard cards (Apple Pay & Google Pay, 3-D Secure) and instant 150+ country travel eSIMs on web and Telegram Mini App.
 
 ## Security & Backup
 - [Avast Antivirus](https://avast.com) - The leading free antivirus software globally.
