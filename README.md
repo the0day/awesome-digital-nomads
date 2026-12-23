@@ -148,6 +148,7 @@
 - [WhatsApp](http://whatsapp.com) - Essential for keeping in touch with contacts outside of Facebook, WhatsApp is available on most platforms.
 - [Skype](http://skype.com/) - A widely used platform for business video conferencing and calls.
 - [Slack](http://slack.com/is) - A leading tool for team communication, now a standard in many businesses. Ensure your company is using it if they aren't already.
+- [Travel eSIM Price Index](https://100sim.app/esim-price-index/) - Price per GB of travel data in 199 countries and territories, with a free CSV.
 
 ## Languages
 - [Google Translate](http://translate.google.com) - The leading translation app supporting over 100 languages, with offline capabilities and photo translation - _iOS and Android_.
