@@ -187,6 +187,7 @@
 
 ## Travel Visas
 - [Brazil - Itamaraty](http://www.portalconsular.itamaraty.gov.br/tabela-de-vistos-para-cidadaos-brasileiros) - Information on visa requirements for Brazilian citizens.
+- [PassApprove](https://passapprove.com/) - Check visa and passport photo framing locally before printing; previews are free and clean exports require payment.
 
 ## Contributing
 
